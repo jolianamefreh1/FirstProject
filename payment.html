@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Select Payment Method</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="payment.css">
+</head>
+
+<body>
+
+  <div class="payment-container">
+    <h2>Select Your Payment Method</h2>
+
+    <div class="payment-options">
+      <div class="payment-method">
+        
+        <button onclick="goToThankYou()">Pay with Cash</button>
+      </div>
+
+      <div class="payment-method">
+        
+        <button onclick="goToThankYou()">Pay with Visa</button>
+      </div>
+
+      <div class="payment-method">
+        
+        <button onclick="goToThankYou()">Pay Online</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function goToThankYou() {
+      window.location.href = "thankyou.html";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login to Book a Birthday Party</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="decorations.css"> <!-- Linking the CSS file -->
+</head>
+
+<body>
+
+  <div class="login-container">
+    <img src="C:\Users\JOLIANA\Downloads\download (4).jpg" alt="Party" class="logo">
+    <h2>Book Your Party Now!</h2>
+    <form id="loginForm">
+      <div class="input-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+      </div>
+      <button type="submit">Login</button>
+      <p  class="signup-link">Don't have an account? <a href="signup.html">Create one</a></p>>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      let username = document.getElementById('username').value;
+      if (username.trim() !== "") {
+        window.location.href = 'decorations.html';  <!-- هنا بتحطها -->
+      } else {
+        alert('Please enter your username.');
+      }
+    });
+  </script>
+
+</body>
+</html>

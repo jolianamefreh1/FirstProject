@@ -1,0 +1,29 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(to right, #89f7fe, #66a6ff); /* ألوان حلوة */
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .thankyou-container {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  }
+  
+  .thankyou-container h1 {
+    color: #00b894;
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .thankyou-container p {
+    color: #636e72;
+    font-size: 20px;
+  }

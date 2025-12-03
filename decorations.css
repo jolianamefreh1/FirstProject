@@ -1,0 +1,86 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    background: linear-gradient(to right, #ffe0f0, #d0f0fd);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+
+.decoration-card img {
+    width: 250px;   /* العرض */
+    height: 200px;  /* الطول */
+    object-fit: cover; /* تخلي الصورة تتملي المربع بطريقة مظبوطة */
+    border-radius: 10px; /* اطراف مدورة عشان تبقى شكلها لذيذ */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* ظل خفيف شكله حلو */
+  }
+
+
+.decorations-container {
+    margin-top: 50px;
+    text-align: center;
+    padding: 20px;
+    background: #ffffffcc;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 1000px;
+}
+
+h1 {
+    color: #ff6f91;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border: 2px solid #ffb6b9;
+    border-radius: 15px;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h2 {
+    color: #ff6f91;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+}
+
+.price {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* زرار تسجيل الخروج */
+#logoutButton {
+    margin-top: 30px;
+    padding: 12px 24px;
+    background-color: #ff6f91;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#logoutButton:hover {
+    background-color: #ff4d6d;
+}

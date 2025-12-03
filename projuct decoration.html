@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose Your Decoration</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="decorations.css">
+  <style>
+    .selected {
+      border: 3px solid #f39c12;
+      background-color: #fff8e1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="decorations-container">
+    <h1>Choose Your Decoration</h1>
+
+    <div class="cards">
+      <div class="card" data-decoration="Pink & Gold Decor">
+        <img src="C:\Users\JOLIANA\Downloads\download.jpg" alt="Pink & Gold Decor">
+        <h2>Pink & Gold Decor</h2>
+        <p>Perfect pink decoration with golden touches for girls.</p>
+        <p class="price">Price: 2000 EGP</p>
+      </div>
+
+      <div class="card" data-decoration="Spider-Man Decor">
+        <img src="C:\Users\JOLIANA\Downloads\download (3).jpg" alt="Spider-Man Decor">
+        <h2>Spider-Man Decor</h2>
+        <p>Superhero themed party for kids.</p>
+        <p class="price">Price: 1500 EGP</p>
+      </div>
+
+      <div class="card" data-decoration="Frozen Queen Decor">
+        <img src="C:\Users\JOLIANA\Downloads\images (1).jpg" alt="Frozen Queen Decor">
+        <h2>Frozen Queen Decor</h2>
+        <p>Royal atmosphere inspired by Elsa and Frozen world.</p>
+        <p class="price">Price: 2500 EGP</p>
+      </div>
+
+      <div class="card" data-decoration="Football Decor">
+        <img src="C:\Users\JOLIANA\Downloads\download (1).jpg" alt="Football Decor">
+        <h2>Football Decor</h2>
+        <p>Soccer-themed decoration for football fans.</p>
+        <p class="price">Price: 2100 EGP</p>
+      </div>
+
+      <div class="card" data-decoration="Jungle Animals Decor">
+        <img src="C:\Users\JOLIANA\Downloads\download (2).jpg" alt="Jungle Animals Decor">
+        <h2>Jungle Animals Decor</h2>
+        <p>Colorful decoration full of cute jungle animals.</p>
+        <p class="price">Price: 2100 EGP</p>
+      </div>
+    </div>
+
+    <button id="finishButton">Finish</button>
+  </div>
+
+  <script>
+    let selectedCard = null;
+
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('click', function() {
+        if (selectedCard) {
+          selectedCard.classList.remove('selected');
+        }
+        card.classList.add('selected');
+        selectedCard = card;
+      });
+    });
+
+    document.getElementById('finishButton').addEventListener('click', function() {
+      if (selectedCard) {
+        const selectedDecoration = selectedCard.getAttribute('data-decoration');
+        // ممكن تحفظي الاختيار لو عايزة تعملي حاجة بيه بعدين
+        localStorage.setItem('selectedDecoration', selectedDecoration);
+        window.location.href = 'payment.html';
+      } else {
+        alert('Please select a decoration first!');
+      }
+    });
+  </script>
+
+</body>
+</html>
